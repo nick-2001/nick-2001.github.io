@@ -5,7 +5,9 @@
     "publications": "研究成果",
     "blog": "博客",
     "travels": "足迹",
-    "navigation": "主导航"
+    "navigation": "主导航",
+    "mentor": "导师",
+    "menu": "打开导航菜单"
   },
   "about": {
     "bio": "个人简介",
@@ -19,7 +21,8 @@
     "social": "社交链接",
     "visits": "访问统计",
     "pageViews": "本页浏览",
-    "news": "最新动态"
+    "news": "最新动态",
+    "eyebrow": "研究与创造"
   },
   "blog": {
     "title": "博客",

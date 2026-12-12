@@ -24,7 +24,7 @@ export const TravelsPage = () => {
   const visitedCount = places.filter(p => p.type === 'visited').length;
 
   return (
-    <main data-page-ready={!loading} className="max-w-5xl mx-auto px-6 py-12">
+    <main data-page-ready={!loading} className="page-shell">
       <div className="flex flex-wrap items-baseline gap-4 mb-8">
         <h1 className="text-2xl font-bold text-gray-900 dark:text-gray-100">
           {t('travels.title')}

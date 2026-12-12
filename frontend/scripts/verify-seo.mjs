@@ -55,7 +55,7 @@ try {
   await page.goto(origin);
   await page.locator('main[data-page-ready="true"]').waitFor();
   assert.equal(new URL(page.url()).pathname, '/');
-  await page.locator('nav a[href="/blog/"]').click();
+  await page.locator('nav a[href="/blog/"]:visible').click();
   await page.waitForFunction(() => document.title.startsWith('博客'));
   assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'), 'https://nick-2001.github.io/blog/');
   await page.locator('main a[href^="/blog/"]').first().click();

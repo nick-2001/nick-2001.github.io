@@ -7,14 +7,14 @@ export const MentorProfile = () => {
   const content = mentor[language];
 
   return (
-    <section aria-label={language === 'en' ? 'About my mentor' : '导师介绍'} className="rounded-2xl border border-gray-200 dark:border-gray-800 bg-gray-50/60 dark:bg-gray-800/30 p-6 sm:p-8">
-      <div className="flex flex-col sm:flex-row gap-6 sm:gap-8 items-start">
+    <section aria-label={language === 'en' ? 'About my mentor' : '导师介绍'} className="rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-slate-900/50 p-5 sm:p-8 lg:p-10">
+      <div className="grid grid-cols-1 md:grid-cols-[10rem_minmax(0,1fr)] gap-6 md:gap-10 items-start">
         <img
           src={`${import.meta.env.BASE_URL}${mentor.image}`}
           alt={content.name}
           width={144}
           height={180}
-          className="w-32 sm:w-36 aspect-[4/5] object-cover rounded-xl border border-gray-200 dark:border-gray-700 flex-shrink-0"
+          className="w-32 md:w-40 aspect-[4/5] object-cover rounded-xl border border-gray-200 dark:border-gray-700 flex-shrink-0"
         />
         <div className="flex-1 min-w-0">
           <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1 mb-2">
@@ -23,7 +23,7 @@ export const MentorProfile = () => {
           </div>
           <p className="text-sm font-medium text-blue-600 dark:text-blue-400">{content.role}</p>
           <p className="mt-1 text-sm text-gray-500 dark:text-gray-400">{content.affiliation}</p>
-          <div className="mt-5 space-y-3 text-sm sm:text-base leading-7 text-gray-700 dark:text-gray-300">
+          <div className="mt-5 space-y-3 text-base leading-8 text-gray-700 dark:text-gray-300">
             <p>{content.intro}</p>
             <p>{content.background}</p>
           </div>

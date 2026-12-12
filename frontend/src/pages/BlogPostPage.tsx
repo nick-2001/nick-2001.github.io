@@ -26,7 +26,7 @@ export const BlogPostPage = () => {
   }
 
   return (
-    <main data-page-ready="true" className="max-w-3xl mx-auto px-6 py-12">
+    <main data-page-ready="true" className="page-shell">
       <Link 
         to="/blog" 
         className="inline-flex items-center gap-2 text-sm text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-100 mb-8 transition-colors"

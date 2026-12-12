@@ -8,7 +8,7 @@ export const BlogPage = () => {
   const { blogs, loading } = useBlogs();
 
   return (
-    <main data-page-ready={!loading} className="max-w-4xl mx-auto px-6 py-12">
+    <main data-page-ready={!loading} className="page-shell">
       <div className="flex items-center justify-between mb-10">
         <h1 className="text-3xl font-bold text-gray-900 dark:text-gray-100">
           {t('blog.title')}

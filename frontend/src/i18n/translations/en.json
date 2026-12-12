@@ -5,7 +5,9 @@
     "publications": "Publications",
     "blog": "Blog",
     "travels": "Travels",
-    "navigation": "Main navigation"
+    "navigation": "Main navigation",
+    "mentor": "Mentor",
+    "menu": "Open navigation menu"
   },
   "about": {
     "bio": "About Me",
@@ -19,7 +21,8 @@
     "social": "Social",
     "visits": "Visits",
     "pageViews": "Page views",
-    "news": "News"
+    "news": "News",
+    "eyebrow": "Research & building"
   },
   "blog": {
     "title": "Blog",
