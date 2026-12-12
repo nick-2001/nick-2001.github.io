@@ -1,0 +1,26 @@
+{
+  "homepage": "https://ic.seu.edu.cn/wx/main.htm",
+  "image": "mentor-wang-xi.jpg",
+  "zh": {
+    "name": "王翕",
+    "alternateName": "Wang Xi",
+    "role": "副教授 · 博士生导师",
+    "affiliation": "东南大学集成电路学院",
+    "intro": "我的导师王翕博士，研究聚焦芯片大模型智能体、计算机体系结构与电子设计自动化（EDA），探索大语言模型在芯片设计与验证中的应用。",
+    "background": "2020 年获美国德克萨斯理工大学计算机科学博士学位，后在清华大学从事博士后研究，合作导师为 David A. Patterson。",
+    "topics": ["芯片大模型智能体", "计算机体系结构", "AI + EDA", "RISC-V"],
+    "linkLabel": "东南大学官方介绍",
+    "sourceLabel": "介绍依据东南大学官方教师主页整理。"
+  },
+  "en": {
+    "name": "Wang Xi",
+    "alternateName": "王翕",
+    "role": "Associate Professor · Ph.D. Supervisor",
+    "affiliation": "School of Integrated Circuits, Southeast University",
+    "intro": "My mentor, Dr. Wang Xi, studies LLM agents for chip design, computer architecture, and electronic design automation (EDA), with a focus on applying large language models to chip design and verification.",
+    "background": "He received his Ph.D. in Computer Science from Texas Tech University in 2020 and subsequently conducted postdoctoral research at Tsinghua University with David A. Patterson.",
+    "topics": ["LLM Agents for Chips", "Computer Architecture", "AI + EDA", "RISC-V"],
+    "linkLabel": "Official SEU profile",
+    "sourceLabel": "Based on his official Southeast University faculty profile."
+  }
+}

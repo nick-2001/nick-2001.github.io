@@ -3,6 +3,7 @@ import { ThemeProvider } from './context/ThemeContext';
 import { LanguageProvider } from './i18n/LanguageContext';
 import { Seo } from './seo/Seo';
 import { Navbar } from './components/layout/Navbar';
+import { MentorPage } from './pages/MentorPage';
 import { AboutPage } from './pages/AboutPage';
 import { BlogPage } from './pages/BlogPage';
 import { BlogPostPage } from './pages/BlogPostPage';
@@ -20,6 +21,7 @@ const App = () => {
             <Routes>
               <Route path="/" element={<AboutPage />} />
               <Route path="/about" element={<Navigate to="/" replace />} />
+              <Route path="/mentor" element={<MentorPage />} />
               <Route path="/publications" element={<PublicationsPage />} />
               <Route path="/blog" element={<BlogPage />} />
               <Route path="/blog/:id" element={<BlogPostPage />} />

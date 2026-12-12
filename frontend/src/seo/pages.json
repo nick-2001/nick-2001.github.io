@@ -6,6 +6,12 @@
     "type": "ProfilePage"
   },
   {
+    "path": "/mentor/",
+    "title": "Mentor · 导师王翕 Wang Xi｜倪城 Cheng Ni",
+    "description": "倪城的学术导师王翕（Wang Xi），东南大学集成电路学院副教授、博士生导师，研究芯片大模型智能体、计算机体系结构与 EDA。",
+    "type": "WebPage"
+  },
+  {
     "path": "/publications/",
     "title": "论文与研究成果｜倪城 Cheng Ni",
     "description": "倪城（Cheng Ni）的论文与研究成果，包括 ZK-Tracer、零知识证明硬件加速与 AI for Chip 相关研究。",
