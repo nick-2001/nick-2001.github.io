@@ -169,3 +169,13 @@ a, button, summary { -webkit-tap-highlight-color: transparent; }
   .blog-year > h2 { font-size: 17px; }
   .article-pagination { grid-template-columns: minmax(0,1fr); gap: 1.5rem; }
 }
+
+.academic-education { display: grid; gap: 1.2rem; }
+.academic-education li { display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 1rem; }
+.education-period { color: #666; font-size: 13px; padding-top: 1px; }
+.academic-education h3 { font-size: 14px; font-weight: 500; }
+.academic-education p { color: #666; margin-top: .2rem; font-size: 13px; }
+.dark .education-period, .dark .academic-education p { color: #a1a9b5; }
+@media (max-width: 600px) {
+  .academic-education li { grid-template-columns: 105px minmax(0, 1fr); gap: .75rem; }
+}

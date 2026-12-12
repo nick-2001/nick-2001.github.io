@@ -7,6 +7,7 @@ import { useNews } from '../hooks/useNews';
 import { usePublications } from '../hooks/usePublications';
 import { useTranslation } from '../i18n/useTranslation';
 import { profileImageUrl } from '../api/client';
+import education from '../../../backend/app/data/education.json';
 
 type BusuanziWindow = Window & {
   bszCaller?: {
@@ -72,6 +73,23 @@ export const AboutPage = () => {
         </nav>
         <img className="academic-portrait" src={profileImageUrl} alt={profile?.name}
           width={1129} height={753} loading="eager" decoding="async" fetchPriority="high" />
+      </section>
+
+      <section className="academic-section" aria-labelledby="education-title">
+        <h2 id="education-title">{language === 'en' ? 'Education' : '教育经历'}</h2>
+        <ol className="academic-education">
+          {education.map(item => (
+            <li key={item.start}>
+              <span className="education-period">
+                {item.start} — {item.end || (language === 'en' ? 'Present' : '至今')}
+              </span>
+              <div>
+                <h3>{item[language].school}</h3>
+                <p>{item[language].degree}</p>
+              </div>
+            </li>
+          ))}
+        </ol>
       </section>
 
       <section className="academic-section" aria-labelledby="research-title">

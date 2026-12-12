@@ -1,0 +1,14 @@
+[
+  {
+    "start": "2024",
+    "end": null,
+    "zh": { "school": "东南大学", "degree": "集成电路 · 博士在读" },
+    "en": { "school": "Southeast University", "degree": "Ph.D. student in Integrated Circuits" }
+  },
+  {
+    "start": "2020",
+    "end": "2024",
+    "zh": { "school": "武汉科技大学", "degree": "电子科学与技术 · 本科" },
+    "en": { "school": "Wuhan University of Science and Technology", "degree": "B.S. in Electronic Science and Technology" }
+  }
+]
