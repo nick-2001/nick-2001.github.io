@@ -58,6 +58,11 @@ try {
   await page.locator('nav a[href="/blog/"]:visible').click();
   await page.waitForFunction(() => document.title.startsWith('博客'));
   assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'), 'https://nick-2001.github.io/blog/');
+  await page.locator('#blog-search').fill('no-such-article-unique-query');
+  await page.getByRole('button', { name: '查看全部文章' }).waitFor();
+  assert.equal(await page.locator('.blog-list-item').count(), 0);
+  await page.getByRole('button', { name: '查看全部文章' }).click();
+  await page.locator('.blog-list-item').first().waitFor();
   await page.locator('main a[href^="/blog/"]').first().click();
   await page.waitForFunction(() => JSON.parse(document.getElementById('seo-structured-data').textContent)['@graph'].some(item => item['@type'] === 'BlogPosting'));
   await page.getByRole('button', { name: 'Toggle language' }).click();

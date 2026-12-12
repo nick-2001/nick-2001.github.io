@@ -213,3 +213,11 @@ GitHub Actions runs the same checks before deploying. `CHROMIUM_EXECUTABLE_PATH`
 4. Inspect the homepage URL, run the live test and request indexing. Use the indexing report to investigate any exclusions.
 
 Keywords metadata is descriptive only; Google does not use it for ranking. Technical fixes and submission do not guarantee indexing or ranking.
+
+## Writing blog posts
+
+Edit `backend/app/data/blogs_zh.json` and `blogs_en.json`. Use the same stable `id` for both languages, a title, an ISO date (`YYYY-MM-DD`), a short summary and the article body in `content`. Optional `tags` is an array of topic names; topic filters appear when there is more than one topic.
+
+Plain text and trusted HTML are supported. For long posts use `<p>`, `<h2>`, `<h3>`, lists, `<blockquote>`, `<pre><code>` and tables. Start article headings at h2: the page supplies the h1 title. Escape code as HTML (`&lt;`, `&gt;`, `&amp;`). Place article images in `frontend/public/` and reference them from the content with descriptive alt text. Use unique heading text where possible; the reader creates stable numbered section anchors automatically.
+
+Posts sort newest first and are grouped by year. Search covers titles, summaries, body text and tags. Reading time is estimated automatically; articles with multiple sections get a table of contents, and adjacent posts are linked. Publishing is the existing commit/push workflow; it rebuilds article HTML and the sitemap.

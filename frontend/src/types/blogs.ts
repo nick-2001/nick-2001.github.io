@@ -5,6 +5,7 @@ export interface BlogPost {
   summary: string;
   content: string;
   imageUrl?: string;
+  tags?: string[];
 }
 
 export interface BlogsResponse {
