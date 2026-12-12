@@ -177,6 +177,9 @@ export const AboutPage = () => {
           <img
             src={profileImageUrl}
             alt={profile?.name}
+            loading="eager"
+            decoding="async"
+            fetchPriority="high"
             onError={e => { (e.target as HTMLImageElement).style.display = 'none'; }}
             className="w-full aspect-[4/5] object-cover object-center rounded-xl ring-1 ring-gray-200 dark:ring-gray-700 shadow-sm"
           />

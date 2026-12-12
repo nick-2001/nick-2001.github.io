@@ -10,7 +10,6 @@ import social from '../../../backend/app/data/social.json';
 import travels from '../../../backend/app/data/travels.json';
 import blogsEn from '../../../backend/app/data/blogs_en.json';
 import blogsZh from '../../../backend/app/data/blogs_zh.json';
-import profileImage from '../../../backend/app/data/images/profile.jpg';
 
 // API base URL - defaults to localhost for development
 const BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:8000';
@@ -100,6 +99,6 @@ axiosApi.interceptors.response.use(
 );
 
 export const api: ApiClient = USE_STATIC_DATA ? staticApi : axiosApi;
-export const profileImageUrl = USE_STATIC_DATA ? profileImage : `${BASE_URL}/api/profile-image`;
+export const profileImageUrl = `${import.meta.env.BASE_URL}profile.jpg`;
 
 export default api;
