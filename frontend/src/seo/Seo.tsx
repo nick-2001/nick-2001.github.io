@@ -36,12 +36,12 @@ export const Seo = () => {
     meta('description', description);
     meta('keywords', '倪城,Cheng Ni,Ni Cheng,个人主页,MindSparks AI,上智涌现,东南大学,AI for Chip,LLM,硬件验证,ZK-Tracer');
     meta('robots', page || post ? 'index, follow' : 'noindex, follow');
-    for (const [key, value] of Object.entries({ title, description, url, type: post ? 'article' : path === '/' ? 'profile' : 'website', image: `${site}/profile.jpg` })) {
+    for (const [key, value] of Object.entries({ title, description, url, type: post ? 'article' : path === '/' ? 'profile' : 'website', image: `${site}/profile.jpg?v=dc26ea3e` })) {
       meta(`og:${key}`, value, true);
     }
     meta('twitter:title', title);
     meta('twitter:description', description);
-    meta('twitter:image', `${site}/profile.jpg`);
+    meta('twitter:image', `${site}/profile.jpg?v=dc26ea3e`);
     let canonical = document.head.querySelector<HTMLLinkElement>('link[rel="canonical"]');
     if (!canonical) {
       canonical = document.createElement('link');
@@ -53,7 +53,7 @@ export const Seo = () => {
     const person = {
       '@type': 'Person', '@id': `${site}/#person`, name: '倪城',
       alternateName: ['Cheng Ni', 'Ni Cheng'], url: `${site}/`,
-      image: `${site}/profile.jpg`, sameAs: ['https://github.com/nick-2001'],
+      image: `${site}/profile.jpg?v=dc26ea3e`, sameAs: ['https://github.com/nick-2001'],
       jobTitle: 'Founder & CEO',
       affiliation: [{ '@type': 'Organization', name: 'MindSparks AI' }, { '@type': 'CollegeOrUniversity', name: 'Southeast University' }],
       knowsAbout: ['AI for Chip', 'LLM', 'Hardware verification', 'EDA', 'Zero-Knowledge VM'],

@@ -99,6 +99,6 @@ axiosApi.interceptors.response.use(
 );
 
 export const api: ApiClient = USE_STATIC_DATA ? staticApi : axiosApi;
-export const profileImageUrl = `${import.meta.env.BASE_URL}profile.jpg`;
+export const profileImageUrl = `${import.meta.env.BASE_URL}profile.jpg?v=dc26ea3e`;
 
 export default api;
