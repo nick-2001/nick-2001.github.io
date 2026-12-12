@@ -1,4 +1,4 @@
-import { NavLink } from 'react-router-dom';
+import { NavLink, useLocation } from 'react-router-dom';
 import { Menu } from 'lucide-react';
 import { DarkModeToggle } from '../ui/DarkModeToggle';
 import { LanguageToggle } from '../ui/LanguageToggle';
@@ -6,6 +6,7 @@ import { useTranslation } from '../../i18n/useTranslation';
 
 export const Navbar = () => {
   const { t } = useTranslation();
+  const isHome = useLocation().pathname === '/';
   const links = [
     ['/', 'nav.about'], ['/mentor/', 'nav.mentor'], ['/publications/', 'nav.publications'],
     ['/blog/', 'nav.blog'], ['/travels/', 'nav.travels'],
@@ -20,7 +21,7 @@ export const Navbar = () => {
     </NavLink>
   ));
   return (
-    <header className="sticky top-0 z-50 border-b border-slate-200/70 bg-white/95 backdrop-blur-xl dark:border-slate-800 dark:bg-slate-950/95">
+    <header className={`${isHome ? 'academic-header' : ''} sticky top-0 z-50 border-b border-slate-200/70 bg-white/95 backdrop-blur-xl dark:border-slate-800 dark:bg-slate-950/95`}>
       <div className="site-width relative flex h-18 items-center justify-between gap-3">
         <NavLink to="/" end className="flex shrink-0 items-center gap-2.5 font-semibold tracking-tight text-slate-950 dark:text-white">
           <img src={`${import.meta.env.BASE_URL}blackhole.png`} alt="" width={28} height={28} className="h-7 w-7 object-contain dark:invert mix-blend-multiply dark:mix-blend-screen" />
