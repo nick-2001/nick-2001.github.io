@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { useEffect } from 'react';
 import { Eye, Mail, FlaskConical, Target } from 'lucide-react';
 import { useProfile } from '../hooks/useProfile';
@@ -132,39 +133,45 @@ export const AboutPage = () => {
   }
 
   return (
-    <main data-page-ready="true" className="page-shell">
-      <section className="profile-hero" aria-label={t('about.bio')}>
-        <div className="hero-heading">
-          <p className="section-eyebrow mb-5">AI FOR CHIP <span className="mx-2 text-slate-300 dark:text-slate-600">/</span> {t('about.eyebrow')}</p>
-          <div className="flex flex-wrap items-baseline gap-x-4 gap-y-2">
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-semibold tracking-tight text-slate-950 dark:text-white">
-              {language === 'en' ? (profile?.name_english || profile?.name) : profile?.name}
-            </h1>
-            <span className="text-xl sm:text-2xl font-normal text-slate-400 dark:text-slate-500">
-              {language === 'en' ? profile?.name_chinese : profile?.name_english}
-            </span>
+    <main data-page-ready="true" className="page-shell home-page">
+      <section className="signal-hero" aria-label={t('about.bio')}>
+        <div className="signal-topline"><span><i /> RESEARCHER / BUILDER</span><span>AI × HARDWARE</span></div>
+        <div className="signal-grid">
+          <div className="signal-copy">
+            <p className="signal-index">01 — {language === 'en' ? 'HELLO, WORLD.' : '你好，世界。'}</p>
+            <h1>{language === 'en' ? 'Cheng Ni' : '倪城'}<span>{language === 'en' ? '倪城' : 'CHENG NI'}</span></h1>
+            <p className="signal-statement">{language === 'en' ? <>Intelligence,<br /><em>meet silicon.</em></> : <>探索智能，<br /><em>创造可能。</em></>}</p>
+            <p className="signal-summary">{language === 'en'
+              ? 'Building at the intersection of AI and chip design. Founder at MindSparks AI. Researcher at Southeast University.'
+              : '在 AI 与芯片设计的交汇处，做研究，也做产品。MindSparks AI 创始人，东南大学硕博连读在读生。'}</p>
+            <div className="signal-actions">
+              <Link to="/publications/">{language === 'en' ? 'Explore my research' : '探索我的研究'} <span aria-hidden="true">↗</span></Link>
+              <a href={`mailto:${profile?.email}`}>{language === 'en' ? 'Let’s connect' : '与我交流'} <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
-          <p className="mt-4 text-base font-medium text-slate-500 dark:text-slate-400">{profile?.title}</p>
+          <figure className="signal-portrait">
+            <div className="signal-image-frame">
+              <img src={profileImageUrl} alt={profile?.name} width={1129} height={753} loading="eager" decoding="async" fetchPriority="high" />
+              <span className="signal-image-label">CHENG NI / IN THE MAKING</span>
+            </div>
+            <figcaption><span>FOUNDER & RESEARCHER</span><span>MINDSPARKS AI</span></figcaption>
+          </figure>
         </div>
-        <figure className="hero-photo overflow-hidden rounded-2xl border border-slate-200 bg-white p-2 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-          <img src={profileImageUrl} alt={profile?.name} width={1129} height={753}
-            loading="eager" decoding="async" fetchPriority="high"
-            className="w-full aspect-[3/2] lg:aspect-square object-cover object-center rounded-xl" />
-          <figcaption className="flex flex-wrap justify-between gap-1 px-2 pt-3 pb-1 text-xs text-slate-500 dark:text-slate-400">
-            <span>{profile?.name_english}</span><span>MindSparks AI</span>
-          </figcaption>
-        </figure>
-        <div className="hero-bio prose-copy" dangerouslySetInnerHTML={{ __html: profile?.bio || '' }} />
-        {socialLinks && (
-          <div className="hero-social flex flex-wrap gap-2">
-            {socialLinks.links.map(link => (
-              <a key={link.name} href={link.url} target="_blank" rel="noopener noreferrer"
-                className="inline-flex min-h-10 items-center gap-2 rounded-full border border-slate-200 bg-white px-3.5 py-2 text-xs font-medium text-slate-600 transition-colors hover:border-blue-300 hover:text-blue-600 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300 dark:hover:border-blue-500">
-                {iconMap[link.icon]}{language === 'en' && link.name_en ? link.name_en : link.name}
-              </a>
-            ))}
-          </div>
-        )}
+        <div className="signal-footer"><span>LLM × VERIFICATION</span><span>GENERATIVE IP</span><span>AGILE HARDWARE</span></div>
+      </section>
+
+      <section className="home-intro" aria-label={t('about.bio')}>
+        <div><p className="section-eyebrow">02 / {language === 'en' ? 'THE PERSON' : '关于我'}</p>
+          <h2>{language === 'en' ? <>Ideas into<br />practice.</> : <>从想法出发，<br />在实践中推进。</>}</h2>
+        </div>
+        <div>
+          <div className="prose-copy" dangerouslySetInnerHTML={{ __html: profile?.bio || '' }} />
+          {socialLinks && <div className="home-social">{socialLinks.links.map(link => (
+            <a key={link.name} href={link.url} target="_blank" rel="noopener noreferrer">
+              {iconMap[link.icon]}{language === 'en' && link.name_en ? link.name_en : link.name}<span aria-hidden="true">↗</span>
+            </a>
+          ))}</div>}
+        </div>
       </section>
 
       <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_18rem] gap-8 lg:gap-12 border-t border-slate-200 dark:border-slate-800 pt-10">
@@ -173,7 +180,7 @@ export const AboutPage = () => {
           {research && (
             <section>
               <h2 className="section-eyebrow mb-5">
-                {t('about.research')}
+                03 / {t('about.research')}
               </h2>
               <div className="grid sm:grid-cols-2 gap-4">
                 <div className="flex gap-3 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 p-5">
@@ -198,7 +205,7 @@ export const AboutPage = () => {
           {news && news.items.length > 0 && (
             <section>
               <h2 className="section-eyebrow mb-6">
-                {t('about.news')}
+                04 / {t('about.news')}
               </h2>
               <div className="relative">
                 <div className="space-y-6">
