@@ -190,3 +190,26 @@ This is a personal website template. Feel free to fork and customize for your ow
 ---
 
 Built with ❤️ using React, TypeScript, and FastAPI
+
+## Search indexing and static pages
+
+Production builds prerender the React app into HTML for the homepage, publications, blog posts and travels. Each page has its own title, description, canonical URL, social metadata and structured data. The sitemap and robots.txt are generated from the same page list and blog data. Old `/about/` and `/cheng-page/` links redirect to their new equivalents; unknown URLs remain 404 and noindex.
+
+```bash
+cd frontend
+npm ci --legacy-peer-deps
+npx playwright install --only-shell chromium
+VITE_STATIC_SITE=true npm run build
+npm run test:seo
+```
+
+GitHub Actions runs the same checks before deploying. `CHROMIUM_EXECUTABLE_PATH` can optionally select an already-installed Chromium for local builds. The static HTML includes the actual page content even with JavaScript disabled; React restores interactive features on load.
+
+### Google Search Console
+
+1. Add a **URL-prefix** property for `https://nick-2001.github.io/` in Google Search Console.
+2. Verify ownership using the HTML file or meta tag supplied by Google. Place the supplied HTML file in `frontend/public/`, or the exact verification meta tag in `frontend/index.html`, then deploy. Do not invent a verification token.
+3. Submit `https://nick-2001.github.io/sitemap.xml`.
+4. Inspect the homepage URL, run the live test and request indexing. Use the indexing report to investigate any exclusions.
+
+Keywords metadata is descriptive only; Google does not use it for ranking. Technical fixes and submission do not guarantee indexing or ranking.

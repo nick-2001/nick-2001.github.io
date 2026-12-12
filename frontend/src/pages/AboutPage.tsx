@@ -119,11 +119,11 @@ const VisitCounter = () => {
 export const AboutPage = () => {
   const { profile, loading: pLoading } = useProfile();
   const { research, loading: rLoading } = useResearch();
-  const { socialLinks } = useSocialLinks();
+  const { socialLinks, loading: sLoading } = useSocialLinks();
   const { news, loading: nLoading } = useNews();
   const { t, language } = useTranslation();
 
-  if (pLoading || rLoading || nLoading) {
+  if (pLoading || rLoading || nLoading || sLoading) {
     return (
       <div className="flex justify-center items-center h-64 text-gray-400">
         {t('common.loading')}
@@ -132,7 +132,7 @@ export const AboutPage = () => {
   }
 
   return (
-    <main className="max-w-5xl mx-auto px-6 py-10">
+    <main data-page-ready="true" className="max-w-5xl mx-auto px-6 py-10">
       {/* Hero */}
       <section className="flex flex-col-reverse md:flex-row gap-8 lg:gap-12 items-start mb-16">
         <div className="flex-1 min-w-0">

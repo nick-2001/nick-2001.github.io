@@ -8,7 +8,7 @@ export const BlogPage = () => {
   const { blogs, loading } = useBlogs();
 
   return (
-    <main className="max-w-4xl mx-auto px-6 py-12">
+    <main data-page-ready={!loading} className="max-w-4xl mx-auto px-6 py-12">
       <div className="flex items-center justify-between mb-10">
         <h1 className="text-3xl font-bold text-gray-900 dark:text-gray-100">
           {t('blog.title')}
@@ -22,7 +22,7 @@ export const BlogPage = () => {
           blogs.items.map(post => (
             <Link
               key={post.id}
-              to={`/blog/${post.id}`}
+              to={`/blog/${post.id}/`}
               className="group flex flex-col md:flex-row gap-6 rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 overflow-hidden hover:shadow-lg transition-all duration-300"
             >
               {post.imageUrl && (

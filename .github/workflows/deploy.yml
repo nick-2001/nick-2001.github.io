@@ -34,14 +34,19 @@ jobs:
         working-directory: frontend
         run: npm ci --legacy-peer-deps
 
+      - name: Install prerender browser
+        working-directory: frontend
+        run: npx playwright install --with-deps --only-shell chromium
+
       - name: Build
         working-directory: frontend
         env:
           VITE_STATIC_SITE: "true"
         run: npm run build
 
-      - name: Add SPA fallback
-        run: cp frontend/dist/index.html frontend/dist/404.html
+      - name: Verify static pages and SEO
+        working-directory: frontend
+        run: npm run test:seo
 
       - name: Setup Pages
         uses: actions/configure-pages@v5

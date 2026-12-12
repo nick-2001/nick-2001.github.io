@@ -1,0 +1,26 @@
+[
+  {
+    "path": "/",
+    "title": "倪城 Cheng Ni｜个人主页 · AI for Chip",
+    "description": "倪城（Cheng Ni），MindSparks AI 上智涌现创始人、东南大学研究生，研究 AI for Chip、LLM 验证加速、IP 自动生成与硬件敏捷开发。查看研究成果、论文与个人动态。",
+    "type": "ProfilePage"
+  },
+  {
+    "path": "/publications/",
+    "title": "论文与研究成果｜倪城 Cheng Ni",
+    "description": "倪城（Cheng Ni）的论文与研究成果，包括 ZK-Tracer、零知识证明硬件加速与 AI for Chip 相关研究。",
+    "type": "CollectionPage"
+  },
+  {
+    "path": "/blog/",
+    "title": "博客与动态｜倪城 Cheng Ni",
+    "description": "倪城（Cheng Ni）的个人博客、创业动态与研究记录。",
+    "type": "CollectionPage"
+  },
+  {
+    "path": "/travels/",
+    "title": "旅行足迹｜倪城 Cheng Ni",
+    "description": "倪城（Cheng Ni）的旅行足迹、生活城市与到访地点。",
+    "type": "CollectionPage"
+  }
+]

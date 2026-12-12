@@ -16,7 +16,7 @@ export const BlogPostPage = () => {
 
   if (!post) {
     return (
-      <main className="max-w-3xl mx-auto px-6 py-20 text-center">
+      <main data-page-ready="true" className="max-w-3xl mx-auto px-6 py-20 text-center">
         <h1 className="text-2xl font-bold text-gray-900 dark:text-gray-100 mb-4">Blog Post Not Found</h1>
         <Link to="/blog" className="text-blue-600 hover:text-blue-500 flex items-center justify-center gap-2">
           <ArrowLeft className="w-4 h-4" /> Back to Blogs
@@ -26,7 +26,7 @@ export const BlogPostPage = () => {
   }
 
   return (
-    <main className="max-w-3xl mx-auto px-6 py-12">
+    <main data-page-ready="true" className="max-w-3xl mx-auto px-6 py-12">
       <Link 
         to="/blog" 
         className="inline-flex items-center gap-2 text-sm text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-100 mb-8 transition-colors"
