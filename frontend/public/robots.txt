@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://nicheng-ai.github.io/cheng-page/sitemap.xml
+Sitemap: https://nick-2001.github.io/sitemap.xml

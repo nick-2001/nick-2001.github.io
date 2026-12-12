@@ -1,5 +1,7 @@
 # Cheng Ni - Personal Website
 
+Website: https://nick-2001.github.io/
+
 A modern personal website built with React + TypeScript + FastAPI, featuring dark mode, internationalization (Chinese/English), and a clean, responsive design.
 
 ## 🚀 Features
@@ -169,7 +171,7 @@ Built files will be in `frontend/dist/`
 
 ### Deployment
 
-- **Frontend:** Deploy to Vercel, Netlify, or any static hosting
+- **Frontend:** GitHub Pages at https://nick-2001.github.io/. The repository must be named `nick-2001.github.io`; pushes to `main` run `.github/workflows/deploy.yml` and publish the static build.
 - **Backend:** Deploy to Railway, Render, or any Python hosting service
 
 ## 📄 License
