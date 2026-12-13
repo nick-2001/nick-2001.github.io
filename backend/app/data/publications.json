@@ -8,8 +8,7 @@
       "venue": "63rd ACM/IEEE Design Automation Conference (DAC), 2026, pp. 1–7",
       "venue_short": "DAC",
       "year": 2026,
-      "url": "https://doi.org/10.1145/3770743.3804142",
-      "pdf_url": "https://arxiv.org/pdf/2605.25493",
+      "url": "https://dl.acm.org/doi/10.1145/3770743.3804142",
       "thumbnail": "publications/zk-tracer.svg",
       "tags": ["ZKP", "zkVM", "Hardware Accelerator"]
     },
