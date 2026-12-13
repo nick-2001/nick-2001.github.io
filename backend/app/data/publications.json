@@ -5,11 +5,12 @@
       "title": "ZK-Tracer: A High-Performance Heterogeneous Accelerator for Zero-Knowledge VM Trace Generation",
       "title_en": "ZK-Tracer: A High-Performance Heterogeneous Accelerator for Zero-Knowledge VM Trace Generation",
       "authors": "Jieran Cui, Zhengkai Wen, Haowen Fang, Yinan Zhu, Jia Xiong, Cheng Ni, Mingchi Zhang, Nan Guan, Xi Wang",
-      "venue": "Design Automation Conference (DAC), 2026",
+      "venue": "63rd ACM/IEEE Design Automation Conference (DAC), 2026, pp. 1–7",
       "venue_short": "DAC",
       "year": 2026,
-      "url": "https://arxiv.org/pdf/2605.25493",
-      "thumbnail": "publications/zk-tracer.png",
+      "url": "https://doi.org/10.1145/3770743.3804142",
+      "pdf_url": "https://arxiv.org/pdf/2605.25493",
+      "thumbnail": "publications/zk-tracer.svg",
       "tags": ["ZKP", "zkVM", "Hardware Accelerator"]
     },
     {

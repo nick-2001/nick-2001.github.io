@@ -107,7 +107,7 @@ export const AboutPage = () => {
                   <span key={index}>{part}{index < parts.length - 1 && <strong>Cheng Ni</strong>}</span>
                 ))}</p>
                 <p><em>{publication.venue}</em></p>
-                <a href={publication.url}>{language === 'en' ? 'paper' : '论文'}</a>
+                <a href={publication.pdf_url || publication.url}>{language === 'en' ? 'paper' : '论文'}</a>
                 <p className="academic-tags">{publication.tags.join(' · ')}</p>
               </div>
             </article>

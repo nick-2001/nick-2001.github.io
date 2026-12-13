@@ -10,6 +10,8 @@ class Publication(BaseModel):
     venue_short: str
     year: int
     url: Optional[str] = ""
+    pdf_url: Optional[str] = None
+    thumbnail: Optional[str] = None
     tags: List[str] = []
 
 class PublicationsResponse(BaseModel):

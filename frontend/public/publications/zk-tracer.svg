@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 234">
+  <title>ZK-Tracer — Main Trace Unit and parallel Permutation Trace Units</title>
+  <rect x=".5" y=".5" width="179" height="233" fill="white" stroke="#dce3ed"/>
+  <g font-family="Georgia, serif" fill="#182b42" text-anchor="middle">
+    <text x="90" y="38" font-size="25" font-weight="bold">ZK-Tracer</text>
+    <text x="90" y="58" font-size="12">zkVM Trace Generation</text>
+  </g>
+  <g stroke="#8695ab" stroke-width="3" fill="none">
+    <path d="M48 76v12m14-12v12m14-12v12m14-12v12m14-12v12m14-12v12m14-12v12"/>
+    <path d="M48 174v12m14-12v12m14-12v12m14-12v12m14-12v12m14-12v12m14-12v12"/>
+    <path d="M20 103h12m-12 14h12m-12 14h12m-12 14h12m-12 14h12M148 103h12m-12 14h12m-12 14h12m-12 14h12m-12 14h12"/>
+  </g>
+  <rect x="32" y="88" width="116" height="86" rx="6" fill="#f4f7fb" stroke="#40536b" stroke-width="2"/>
+  <rect x="40" y="96" width="44" height="70" rx="3" fill="#1767ab"/>
+  <g fill="#c7dbef">
+    <rect x="92" y="96" width="48" height="20" rx="3"/>
+    <rect x="92" y="121" width="48" height="20" rx="3"/>
+    <rect x="92" y="146" width="48" height="20" rx="3"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="13" text-anchor="middle" fill="#182b42">
+    <text x="62" y="136" font-weight="bold" fill="white">MTU</text>
+    <text x="116" y="111">PTU</text>
+    <text x="116" y="136">PTU</text>
+    <text x="116" y="161">PTU</text>
+    <text x="90" y="214" letter-spacing="2" fill="#40536b">DAC 2026</text>
+  </g>
+</svg>
